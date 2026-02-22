@@ -7,11 +7,8 @@ public class Comment : BaseEntityWithId
     public Guid UserId { get; set; }
     public User User { get; set; } = null!;
     
-    public Guid? GenericPostId { get; set; }
-    public GenericPost? GenericPost { get; set; }
-    
-    public Guid? SolutionId { get; set; }
-    public Solution? Solution { get; set; }
+    public Guid CommentableId { get; set; }
+    public Commentable? Commentable { get; set; }
     
     public Guid? ParentCommentId { get; set; }
     public Comment? ParentComment { get; set; }

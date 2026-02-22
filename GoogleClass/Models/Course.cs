@@ -2,5 +2,10 @@
 
 public class Course: BaseEntityWithId
 {
-    public String Title { get; set; }
+    public string Title { get; set; }
+    
+    public Guid AuthorId { get; set; }
+    public User Author { get; set; }
+    
+    public ICollection<CourseRole> CourseRoles { get; set; } = new List<CourseRole>();
 }

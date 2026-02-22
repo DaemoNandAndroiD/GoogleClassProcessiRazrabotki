@@ -2,5 +2,5 @@
 
 public abstract class GenericPost : Post
 {
-    public ICollection<FilePost> Posts { get; set; } = new List<FilePost>();
+    public ICollection<FilePost> FilePosts { get; set; } = new List<FilePost>();
 }

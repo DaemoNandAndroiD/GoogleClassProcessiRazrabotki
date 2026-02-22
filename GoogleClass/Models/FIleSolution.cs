@@ -1,6 +1,6 @@
 ﻿namespace GoogleClass.Models;
 
-public class FileSolution
+public class FileSolution : BaseEntityWithId
 {
     public Guid FileId { get; set; }
     public File File { get; set; }
